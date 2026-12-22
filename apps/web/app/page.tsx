@@ -26,7 +26,7 @@ import {
   getHeaderPrimaryCtaLabel,
   getHeaderSecondaryCtaUrl,
 } from "./constants/branding";
-import copilotKitLogo from "./image.png";
+import copilotKitLogo from "./imageaimcpapp.png";
 
 // ---------------------------------------------------------------------------
 // Module-level constants — stable references, no re-render issues
